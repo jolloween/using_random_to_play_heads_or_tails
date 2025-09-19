@@ -1,0 +1,6 @@
+heads_tails = (random.randint(1, 2))
+if heads_tails == 1:
+    print("heads")
+else:
+    print("tails")
+print(heads_tails)
